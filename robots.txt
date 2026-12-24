@@ -1,0 +1,39 @@
+# CHEN Mei | Lanzhou Jiaotong University
+# Search, retrieval and AI training on original academic text are welcome.
+# Preferred full text (Chinese and English, Markdown)
+# https://profchenmei.github.io/llms.txt
+# Structured source for every section, including both languages
+# https://profchenmei.github.io/config.json
+# Homepage
+# https://profchenmei.github.io/
+#
+# The routes below share one HTML document. URL fragments are browser-only.
+# Without JavaScript, read llms.txt or the corresponding fields in config.json.
+#
+# 中文
+# https://profchenmei.github.io/#zh/home  [profile.intro.zh, home.zh]
+# https://profchenmei.github.io/#zh/publications  [pages.publications.content.zh]
+# https://profchenmei.github.io/#zh/patents  [pages.patents.content.zh]
+# https://profchenmei.github.io/#zh/books  [pages.books.content.zh]
+# https://profchenmei.github.io/#zh/software  [pages.software.content.zh]
+# https://profchenmei.github.io/#zh/projects  [pages.projects.content.zh]
+# https://profchenmei.github.io/#zh/awards  [pages.awards.content.zh]
+#
+# English
+# https://profchenmei.github.io/#en/home  [profile.intro.en, home.en]
+# https://profchenmei.github.io/#en/publications  [pages.publications.content.en]
+# https://profchenmei.github.io/#en/patents  [pages.patents.content.en]
+# https://profchenmei.github.io/#en/books  [pages.books.content.en]
+# https://profchenmei.github.io/#en/software  [pages.software.content.en]
+# https://profchenmei.github.io/#en/projects  [pages.projects.content.en]
+# https://profchenmei.github.io/#en/awards  [pages.awards.content.en]
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /config.json
+Allow: /llms.txt
+Allow: /script.js
+Allow: /sitemap.xml
+
+Sitemap: https://profchenmei.github.io/sitemap.xml
