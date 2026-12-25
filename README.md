@@ -48,8 +48,8 @@
 | --- | --- |
 | 主标题和次标题 | `# 研究方向`、`## 2026` |
 | 加粗、斜体、下划线、删除线 | `**加粗**`、`*斜体*`、`++下划线++`、`~~删除~~` |
-| 插图 | `![校门](media/campus-lzjtu.webp)` |
-| 图片宽度和对齐 | `![校门](media/campus-lzjtu.webp){width=60% align=center}` |
+| 插图 | `![校门](media/campus-lzjtu.jpg)` |
+| 图片宽度和对齐 | `![校门](media/campus-lzjtu.jpg){width=60% align=center}` |
 | 站内链接 | `[论文成果](#publications)`，保留当前语言 |
 | 视频 | `!video[学术报告](media/lecture.mp4)` |
 | 阅读和下载 | `[阅读论文](resources/paper.pdf)`、`!download[下载简历](resources/cv.pdf)` |
@@ -59,7 +59,7 @@
 
 ## VI. 主题与依赖库
 
-页首的太阳、月亮和显示器图标分别对应明亮、暗黑和跟随系统。日景采用 `media/campus-lzjtu.webp`，夜景采用 `media/campus-lzjtu-dark.webp`。
+页首的太阳、月亮和显示器图标分别对应明亮、暗黑和跟随系统。日景采用 `media/campus-lzjtu.jpg`，夜景采用 `media/campus-lzjtu-dark.jpg`。
 另外，Bootstrap 5.3.8、markdown-it 14.1.1 和 markdown-it-ins 4.0.0 随站点本地提供，见 `vendor/` 目录。页面使用系统字体和本地 SVG 图标。
 
 ## VII. 开发者
